@@ -1110,7 +1110,8 @@
     if (gate) {
       const input = gate.querySelector("input");
       const err = gate.querySelector(".err");
-      const misses = ["не-а 🙃", "холодно… 🥶", "ну подумай, кто мы друг другу? 🤨", "подсказка: пять букв, начинается на «с» 👀"];
+      // 1–2 ошибки — подшучиваем, после 3-й — подсказка «с _ _ _ я», после 4-й — слово целиком
+      const misses = ["не-а 🙃", "холодно… 🥶", "подсказка: кто мы друг другу? с _ _ _ я 👀", "это «семья» 🤍 впиши и жми"];
       let tries = 0;
       if (loggedIn()) body.classList.add("unlocked");
       gate.addEventListener("submit", (e) => {
